@@ -45,9 +45,9 @@ Output: [[1,2],[3,4]]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 50.33%)  
-**Memory:** 15 MB (beats 82.28%)  
-**Submitted:** 2026-11-28T05:47:14.195Z  
+**Runtime:** 0 ms  
+**Memory:** 8.4 MB  
+**Submitted:** 2026-11-28T05:47:18.481Z  
 
 ```cpp
 #include <vector>
