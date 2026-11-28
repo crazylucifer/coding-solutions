@@ -46,9 +46,9 @@ Output: [3,4,6,16,17]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 12.5 MB (beats 42.55%)  
-**Submitted:** 2026-11-28T05:43:24.633Z  
+**Runtime:** 0 ms  
+**Memory:** 8.2 MB  
+**Submitted:** 2026-11-28T05:43:31.946Z  
 
 ```cpp
 #include <vector>
